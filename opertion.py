@@ -8,7 +8,7 @@ def add(a, b):
     return a + b
 def subtract(a, b):
     """מחסר שני מספרים"""
-    return
+    return a - b
 
 def multiply(a, b):
     """מכפיל שני מספרים"""
