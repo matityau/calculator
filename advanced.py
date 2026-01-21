@@ -1,3 +1,8 @@
+"""
+advanced מודול
+==============
+.מכיל פעולות חשבון מתקדמות: חזקה, שורש, מודולו
+"""
 def power(base, exponent):
     """העלאה בחזקה"""
     return base ** exponent
