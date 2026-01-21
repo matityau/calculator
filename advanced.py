@@ -18,7 +18,7 @@ def modulo(a, b):
 def factorial(n):
     """מחשב עצרת של מספר"""
     if n < 0:
-        "!שגיאה: אין עצרת למספר שלילי" return
+        return "!שגיאה: אין עצרת למספר שלילי"
     result = 1
     for i in range(1, n + 1):
         result *= i

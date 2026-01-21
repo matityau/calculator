@@ -1,5 +1,5 @@
 from opertion import add, subtract, multiply, divide
-from advanced import power, square_root, modulo
+from advanced import power, square_root, modulo,factorial
 from ui import get_number, show_menu
 
 print("ברוכים הבאים לםמחשבון")
@@ -27,23 +27,24 @@ while True:
         elif choice == "5":
             print(f"תוצאה: {power(num1, num2)}")
 
-    elif choice == "6":
-        num = get_number("הכנס מספר: ")
-        print(f"תוצאה: {square_root(num)}")
-
+        elif choice == "6":
+            num = get_number("הכנס מספר: ")
+            print(f"תוצאה: {square_root(num)}")
+        elif choice == "7":
+            print(f"תוצאה: {factorial(num)}")
     else:
         print("!בחירה לא חוקית")
 
-result1 = add(5, 3)
-print(f"5 + 3 = {result1}")
-result2 = subtract(10, 4)
-print(f"10 - 4 = {result2}")
-
-print(f"6 * 7 = {multiply(6, 7)}")
-print(f"20 / 4 = {divide(20, 4)}")
-print(f"10 / 0 = {divide(10, 0)}")
-
-print("--- פעולות מתקדמות ---n")
-print(f"2 ^ 8 = {power(2, 8)}")
-print(f"√16 = {square_root(16)}")
-print(f"17 % 5 = {modulo(17, 5)}")
+# result1 = add(5, 3)
+# print(f"5 + 3 = {result1}")
+# result2 = subtract(10, 4)
+# print(f"10 - 4 = {result2}")
+#
+# print(f"6 * 7 = {multiply(6, 7)}")
+# print(f"20 / 4 = {divide(20, 4)}")
+# print(f"10 / 0 = {divide(10, 0)}")
+#
+# print("--- פעולות מתקדמות ---n")
+# print(f"2 ^ 8 = {power(2, 8)}")
+# print(f"√16 = {square_root(16)}")
+# print(f"17 % 5 = {modulo(17, 5)}")
