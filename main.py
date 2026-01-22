@@ -1,6 +1,7 @@
 from opertion import add, subtract, multiply, divide
 from advanced import power, square_root, modulo,factorial
 from ui import get_number, show_menu
+from history import add_to_history, show_history, clear_history
 
 print("ברוכים הבאים לםמחשבון")
 print("=====================")
@@ -12,26 +13,43 @@ while True:
         print("להתראות!")
         break
 
-    if choice in ["1", "2", "3", "4", "5"]:
+    if choice in ["1", "2", "3", "4", "5","7", "8", "9"]:
         num1 = get_number("הכנס מספר ראשון: ")
         num2 = get_number("הכנס מספר שני: ")
 
         if choice == "1":
-            print(f"תוצאה: {add(num1, num2)}")
+            result= add(num1, num2)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num1} + {num2}", result)
         elif choice == "2":
-            print(f"תוצאה: {subtract(num1, num2)}")
+            result= subtract(num1, num2)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num1} - {num2}", result)
         elif choice == "3":
-            print(f"תוצאה: {multiply(num1, num2)}")
+            result= multiply(num1, num2)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num1} * {num2}", result)
         elif choice == "4":
-            print(f"תוצאה: {divide(num1, num2)}")
+            result= divide(num1, num2)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num1} / {num2}", result)
         elif choice == "5":
-            print(f"תוצאה: {power(num1, num2)}")
-
+            result= power(num1, num2)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num1} ** {num2}", result)
         elif choice == "6":
             num = get_number("הכנס מספר: ")
-            print(f"תוצאה: {square_root(num)}")
+            result = square_root(num)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num} ** {num}", result)
         elif choice == "7":
-            print(f"תוצאה: {factorial(num)}")
+            result= modulo(num1, num2)
+            print(f"תוצאה: {result}")
+            add_to_history(f"{num1} * {num2}", result)
+        elif choice == "8":
+            show_history()
+        elif choice == "9":
+            clear_history()
     else:
         print("!בחירה לא חוקית")
 
