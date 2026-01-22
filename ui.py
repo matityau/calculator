@@ -1,17 +1,3 @@
-"""
-ui מודול
-========
-.מכיל פונקציות לממשק המשתמש
-"""
-
-def get_number(prompt):
-    """מקבל מספר מהמשתמש"""
-    while True:
-        try:
-            return float(input(prompt))
-        except ValueError:
-            print("!שגיאה: נא להזין מספר")
-
 def show_menu():
     """מציג את התפריט"""
     print("\n=== תפריט ===")
@@ -21,6 +7,8 @@ def show_menu():
     print("4. חילוק")
     print("5. חזקה")
     print("6. שורש")
-    print(" 7. עצרת")
+    print("--- היסטוריה ---")
+    print("8. הצג היסטוריה")
+    print("9. נקה היסטוריה")
     print("0. יציאה")
     return input("בחר פעולה: ")
