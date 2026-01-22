@@ -13,8 +13,11 @@ def subtract(a, b):
 def multiply(a, b):
     """מכפיל שני מספרים"""
     return a * b
+from colors import print_error
+
 def divide(a, b):
     """מחלק שני מספרים"""
     if b == 0:
-        return  "!שגיאה: אי אפשר לחלק באפס"
+        print_error("!שגיאה: אי אפשר לחלק באפס")
+        return None
     return a / b
