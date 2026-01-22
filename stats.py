@@ -21,3 +21,7 @@ def find_min(numbers):
     if not numbers:
         return None
     return min(numbers)
+
+def median(numbers):
+    sorted_numbers = sorted(numbers)
+    return sorted_numbers[len(sorted_numbers) // 2]
