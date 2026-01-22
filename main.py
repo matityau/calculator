@@ -3,8 +3,10 @@ from advanced import power, square_root, modulo,factorial
 from ui import get_number, show_menu
 from history import add_to_history, show_history, clear_history
 
-print("ברוכים הבאים לםמחשבון")
-print("=====================")
+print("╔════════════════════════════╗")
+print("║  ברוכים הבאים למחשבון!     ║")
+print("║        גרסה 4.0            ║")
+print("╚════════════════════════════╝")
 
 while True:
     choice = show_menu()
